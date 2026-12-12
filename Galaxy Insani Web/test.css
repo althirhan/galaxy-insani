@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'Nunito';
+    src: url('Media/Nunito-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'PJS';
+    src: url('Media/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+}
+
+.reviews-container {
+    font-family: 'PJS';
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.review-cards {
+    background-color: skyblue;
+    padding: 2vw;
+    margin: 0;
+    border-radius: 1rem;
+}
+
+.stars {
+    display: flex;
+    gap: 0.5rem;
+    width: fit-content;
+}
+.star {
+    width: 2vw;
+    min-width: 15px;
+}
+
+.profile-pic {
+    width: 5vw;
+    min-width: 25px;
+    height:fit-content;
+    background-color: gray;
+    border-radius: 999px;
+}
+.pp-name-reviewer {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.reviewer-name {
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+.review-metadata {
+    font-weight: thin;
+    font-size: small;
+    opacity: 50%;
+    margin: 0;
+}
