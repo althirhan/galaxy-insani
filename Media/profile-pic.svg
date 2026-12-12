@@ -1,0 +1,8 @@
+<svg width="100" height="100" version="1.1" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <mask id="a" maskUnits="userSpaceOnUse">
+   <path d="m0 0v-100h100v100z" fill="#e3dbe2" stroke-width="1.3862"/>
+  </mask>
+ </defs>
+ <path transform="scale(1,-1)" d="m50-25a25 25 0 0 1-25-25 25 25 0 0 1 25-25 25 25 0 0 1 25 25 25 25 0 0 1-25 25zm0-50a50 50 0 0 1-50-50 50 50 0 0 1 50-50 50 50 0 0 1 50 50 50 50 0 0 1-50 50z" fill="#f9f9f9" mask="url(#a)" stroke-width=".85198"/>
+</svg>
