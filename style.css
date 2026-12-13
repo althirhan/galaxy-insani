@@ -39,6 +39,7 @@ button:active {
 
 html, body {
     overflow-x: hidden;
+    overflow-x: clip;
 }
 body {
     background-color: #F1F5F9;
@@ -158,6 +159,7 @@ li:active {
 .background-item {
     position: absolute;
     z-index: -2;
+    overflow: hidden;
 }
 .shape1 {
     width: 100%;
