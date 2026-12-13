@@ -37,11 +37,13 @@ button:active {
     margin: 2em 0 1em 0;
 }
 
+html, body {
+    overflow-x: hidden;
+}
 body {
     background-color: #F1F5F9;
     margin: 0;
     font-family: 'PJS';
-    overflow-x: hidden;
 }
 
 /*header section*/
