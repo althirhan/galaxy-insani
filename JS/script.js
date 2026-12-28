@@ -2,23 +2,23 @@
 
 //index.html to everything
 document.getElementById("registerNow").addEventListener("click", function() {
-    window.location.href = "login.html";
+    window.location.href = "../HTML/login.html";
 });
 document.getElementById("learnMore").addEventListener("click", function() {
-    window.location.href = "about.html";
+    window.location.href = "../HTML/about.html";
 });
 document.getElementById("homeProgram_KB").addEventListener("click", function() {
-    window.location.href = "programs.html#kelompokBermain";
+    window.location.href = "../HTML/programs.html#kelompokBermain";
 });
 document.getElementById("homeProgram_TK").addEventListener("click", function() {
-    window.location.href = "programs.html#tamanKanakKanak";
+    window.location.href = "../HTML/programs.html#tamanKanakKanak";
 });
 document.getElementById("homeProgram_daycare").addEventListener("click", function() {
-    window.location.href = "programs.html#dayCare";
+    window.location.href = "../HTML/programs.html#dayCare";
 });
 document.getElementById("homeProgram_terapi").addEventListener("click", function() {
-    window.location.href = "programs.html#terapiTumbuh";
+    window.location.href = "../HTML/programs.html#terapiTumbuh";
 });
 document.getElementById("homeProgram_Bimbel").addEventListener("click", function() {
-    window.location.href = "programs.html#bimBel";
+    window.location.href = "../HTML/programs.html#bimBel";
 });
