@@ -1,0 +1,392 @@
+/*Hero Section*/
+.HeroSection {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3em;
+}
+.HeroTexts h3 {
+    font-size: 1.3rem;
+    text-align: center;
+    margin: 1em;
+}
+.HeroTexts h4 {
+    font-size: 1em;
+    text-align: center;
+    margin: 1em;
+}
+.HeroButtons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.HeroButton {
+    font-family: inherit;
+    background-color: #ff8fa3;
+    padding: 1em;
+    margin: 1em;
+    border-radius: 1em;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.8em;
+    width: fit-content;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+
+    border: none;
+    outline: none;
+
+    transition: transform 0.3s;
+}
+.HeroButton:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+.HeroButton img {
+    width: 1.5em;
+}
+
+.Element {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    width: 45vw;
+    z-index: -1;
+}
+.one {
+    top: -25%;
+    left: -25%;
+}
+.two {
+    top: 15%;
+    left: 80%;
+    transform: rotate(15deg);
+}
+.three {
+    top: 50%;
+    left: -15%;
+    transform: rotate(-15deg);
+}
+.bg {
+    width: 100vw;
+    top: 10%;
+    left: 0%;
+    z-index: -1;
+    align-self: center;
+}
+
+/*Programs Section*/
+.ProgramsArticlesList {
+    display: flex;
+    overflow: auto;
+    gap: 1em;
+    padding: 1em;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    
+    animation: BlurFadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+.ProgramsArticle {
+    background-color: #6d9dc5;
+    border-radius: 2em;
+    margin: auto;
+    padding: 1em;
+    width: 50vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s;
+    gap: 1em;
+}
+.ProgramsArticle h3 {
+    font-family: "Nunito";
+    font-size: 1.5rem;
+    margin: 0;
+}
+.ProgramsArticle p {
+    font-family: inherit;
+    font-size: 1rem;
+    margin: 0;
+}
+.ProgramsArticle:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    border: thick;
+    border-color: white;
+}
+.ProgramsArticleButton {
+    font-family: inherit;
+    background-color: #ff8fa3;
+    padding: 1em;
+    margin: 1em;
+    border-radius: 1em;
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    width: fit-content;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+
+    border: none;
+    outline: none;
+
+    transition: transform 0.3s;
+}
+.ProgramsArticleButton:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+.ProgramsArticleButton:active {
+    transform: translatey(0);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+.ProgramsImageCropper {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 1em;
+    overflow: clip;
+}
+.ProgramsImageCropper img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+}
+
+/*Why Us Section*/
+.WhyUsHeader {
+    position: relative;
+    
+    animation: BlurFadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+.WhyUsHeader p {
+    font-size: 1rem;
+    text-align: center;
+    margin: 1em 2em;
+}
+.WhyUsArticle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    gap: 1em;
+    margin: 2em 0;
+    
+    animation: BlurFadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+.WhyUsArticle h4,
+.WhyUsArticle p {
+    margin: 0;
+}
+.WhyUsArticle h4 {
+    font-size: 1.5rem;
+    font-family: "Nunito";
+}
+.WhyUsArticle p {
+    margin: 0 1em;
+    font-size: 1em;
+}
+.WhyUsImageCropper {
+    width: 100%;
+    height: 50vw;
+    margin: 0;
+    overflow: clip;
+}
+.WhyUsImageCropper img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+}
+.WhyUsIcon {
+    width: 25vw;
+    height: 100%;
+    margin: 0;
+}
+.WhyUsBackground {
+    position: absolute;
+    width: 50vw;
+    opacity: 25%;
+    left: 25%;
+    top: 0;
+    z-index: -1;
+}
+.WhyUsHeaderBackground {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 10%;
+    left: 0%;
+    z-index: -1;
+}
+
+/*Review Section*/
+.ReviewSection {
+    position: relative;
+    align-items: center;
+    justify-items: center;
+}
+.ReviewArticle {
+    background-color: #6d9dc5;
+    padding: 1em;
+    margin: 1em;
+    border-radius: 1em;
+    
+    animation: BlurFadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+.StarCluster {
+    width: fit-content;
+}
+.StarIcon {
+    width: 5vw;
+    margin: 0 0.1em;
+}
+.ReviewArticle h4 {
+    font-family: "Nunito";
+}
+
+/*Desktop Viewport*/
+@media (min-width: 768px) {
+    .SectionTitle {
+        font-size: 2em;
+    }
+
+    /*Header Section*/
+    .LogoHeader {
+        width: 8vw;
+        height: auto;
+    }
+    .HeaderTexts h1 {
+        font-size: 1.5em;
+    }
+    .HeaderTexts h2 {
+        font-size: 1em;
+    }
+
+    /*Navigation Section*/
+    ul li {
+        font-size: 1.1rem;
+    }
+
+    /*Hero Section*/
+    .HeroTexts h3 {
+        font-size: 2rem;
+        max-width: 25ch;
+        justify-self: center;
+    }
+    .HeroTexts h4 {
+        font-size: 1.5em;
+        max-width: 45ch;
+    }
+    .HeroButton {
+        font-size: 1.1rem;
+    }
+    .one {
+        width: 25vw;
+        top: -10%;
+        left: -10%;
+    }
+    .two {
+        width: 25vw;
+    }
+    .three {
+        width: 25vw;
+        top: 50%;
+        left: 15%;
+    }
+
+    /*Programs Section*/
+    .ProgramsArticle {
+        width: 100vw;
+        height: auto;
+    }
+
+    /*Why Us Section*/
+    .WhyUsHeader {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        margin: 2em 0;
+    }
+    .WhyUsHeaderBackground {
+        transform: rotate(180deg);
+        height: 25vw;
+        left: 15%;
+        top: 0%;
+    }
+    .WhyUsImageCropper {
+        width: 100%;
+        height: 25vw;
+        margin: 0 2em;
+    }
+    .WhyUsHeader p {
+        font-size: 1.5rem;
+        margin: 0 2em;
+        max-width: 30ch;
+        justify-self: center;
+    }
+    .WhyUsList {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1em;
+    }
+    .WhyUsIcon {
+        width: 20vw;
+        height: 100%;
+    }
+    .WhyUsBackground {
+        width: 35vw;
+        top: -5%;
+        left: 15%;
+    }
+    .WhyUsArticle h4 {
+        font-size: 2rem;
+    }
+    .WhyUsArticle p {
+        font-size: 1.5rem;
+        max-width: 25ch;
+    }
+
+    /*Review Section*/
+    .ReviewCluster {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .ReviewArticle h4 {
+        font-size: 1.8rem;
+    }
+    .ReviewArticle p {
+        font-size: 1.5rem;
+    }
+    .StarIcon {
+        width: 2vw;
+        margin: 0.2em;
+    }
+}
